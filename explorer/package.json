@@ -29,7 +29,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.46.1",
-    "vite": "^7.3.6",
+    "vite": "^7.3.8",
     "vite-node": "^6.0.0",
     "vitest": "^5.0.0"
   }
